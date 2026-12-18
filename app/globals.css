@@ -313,6 +313,7 @@ body {
   
   .website-scope .container { @apply max-w-[1240px]; }
   .website-scope .padding-x { @apply px-5 sm:px-7; }
+  .website-scope .display-h1, .website-scope .display-h2 { @apply font-inter }
 
   /* ============ MIGRATION: LANDING PAGE PRIMITIVES ============ */
 
@@ -408,7 +409,7 @@ body {
 
   /* --- Eyebrow --- */
   .eyebrow {
-    @apply inline-flex items-center gap-2.5 text-[12.5px] font-bold uppercase tracking-[.14em] text-primary-red;
+    @apply inline-flex items-center gap-2.5 text-[12.5px] font-bold uppercase tracking-[.14em] text-primary-red mb-4;
   }
 
   .eyebrow::before {
@@ -497,6 +498,14 @@ body {
 
   .faq-item[data-state="open"] {
     @apply border-transparent shadow-card;
+  }
+
+  .grad {
+    font: inherit;
+    background: linear-gradient(100deg, #fff 0%, #FFC2C4 35%, var(--primary-red-bright) 75%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
   }
 }
 

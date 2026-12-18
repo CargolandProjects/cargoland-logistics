@@ -8,13 +8,22 @@ import { ArrowRight, Clock, Mail, MapPin, Phone } from "lucide-react";
 
 import { cargolandLogo } from "@/assets/images";
 
+// const NAV = [
+//   { href: "/", label: "Home" },
+//   { href: "/services", label: "Services" },
+//   { href: "/airlines", label: "For Airlines" },
+//   { href: "/licences", label: "Licences" },
+//   { href: "/about", label: "About" },
+//   { href: "/contact", label: "Contact" },
+// ] as const;
+
 const NAV = [
   { href: "/", label: "Home" },
   { href: "/services", label: "Services" },
-  { href: "/airlines", label: "For Airlines" },
-  { href: "/licences", label: "Licences" },
-  { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
+  { href: "/#", label: "For Airlines" },
+  { href: "/#", label: "Licences" },
+  { href: "/#", label: "About" },
+  { href: "/#", label: "Contact" },
 ] as const;
 
 export function WebsiteHeader() {
@@ -124,10 +133,7 @@ export function WebsiteHeader() {
           >
             Log in
           </Link>
-          <Link
-            href="/book-shipment"
-            className="btn btn-brand hidden lg:inline-flex"
-          >
+          <Link href="/book-shipment" className="btn btn-brand max-md:hidden!">
             Book a shipment <ArrowRight />
           </Link>
 

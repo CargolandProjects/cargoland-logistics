@@ -9,6 +9,11 @@ import verifiedUser from "./verified-user.png";
 import teamPic from "./team-sahco.jpg";
 import counterBooking from "./counter-booking.jpg";
 import counterTracking from "./counter-tracking.jpg";
+import acceptanceDesk from "./acceptance-desk.jpg";
+import airLoading from "./air-loading.jpg";
+import vanRiders from "./van-riders.jpg";
+import warehouse from "./warehouse.jpg";
+import charterLoading from "./charter-loading.jpg";
 
 export {
   boxChecked,
@@ -22,4 +27,9 @@ export {
   teamPic,
   counterBooking,
   counterTracking,
+  acceptanceDesk,
+  airLoading,
+  vanRiders,
+  warehouse,
+  charterLoading,
 };
