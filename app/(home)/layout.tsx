@@ -1,4 +1,4 @@
-import TrackShipment from "@/components/websitePages/home/TrackShipment";
+import TrackShipment from "@/components/deprecated-website-pages/home/TrackShipment";
 import Footer from "@/components/layout/Footer";
 import ContactHeader from "@/components/layout/ContactHeader";
 import MainHeader from "@/components/layout/Header";

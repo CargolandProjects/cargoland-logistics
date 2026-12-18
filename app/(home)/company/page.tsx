@@ -1,6 +1,6 @@
-import CompanyHero from "@/components/websitePages/company/CompanyHero";
-import OurMissionVision from "@/components/websitePages/company/OurMissionVision";
-import Stats from "@/components/websitePages/home/Stats";
+import CompanyHero from "@/components/deprecated-website-pages/company/CompanyHero";
+import OurMissionVision from "@/components/deprecated-website-pages/company/OurMissionVision";
+import Stats from "@/components/deprecated-website-pages/home/Stats";
 
 export const metadata = {
   title: "About Our Company",

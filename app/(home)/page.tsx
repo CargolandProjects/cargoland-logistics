@@ -1,18 +1,18 @@
 "use client";
 
-import ChooseFreight from "@/components/websitePages/home/ChooseFreight";
-import Faqs from "@/components/websitePages/home/Faqs";
-import Hero from "@/components/websitePages/home/Hero";
-import HowItWorks from "@/components/websitePages/home/HowItWorks";
-import LivePrices from "@/components/websitePages/home/LivePrices";
-import Stats from "@/components/websitePages/home/Stats";
-import WhyChooseUs from "@/components/websitePages/home/WhyChooseUs";
-import { useSession } from "@/lib/hooks/useSession";
+import ChooseFreight from "@/components/deprecated-website-pages/home/ChooseFreight";
+import Faqs from "@/components/deprecated-website-pages/home/Faqs";
+import HowItWorks from "@/components/deprecated-website-pages/home/HowItWorks";
+import LivePrices from "@/components/deprecated-website-pages/home/LivePrices";
+import Stats from "@/components/deprecated-website-pages/home/Stats";
+import WhyChooseUs from "@/components/deprecated-website-pages/home/WhyChooseUs";
+import { Hero } from "@/components/new-website/home/Hero";
+// import { useSession } from "@/lib/hooks/useSession";
 
 export default function HomePage() {
-  const { session, status, isTeamMember } = useSession();
+  // const { session, status, isTeamMember } = useSession();
   
-  console.log("Session:", session, status, isTeamMember);
+  // console.log("Session:", session, status, isTeamMember);
   return (
     <div>
       <Hero />
