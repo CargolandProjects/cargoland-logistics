@@ -1,6 +1,6 @@
-import TrackShipment from "@/components/deprecated-website-pages/home/TrackShipment";
 import Footer from "@/components/layout/Footer";
 import { WebsiteHeader } from "@/components/layout/WebsiteHeader";
+import { ClosingCTA } from "@/components/new-website/home/ClosingCTA";
 
 export default function HomeLayout({
   children,
@@ -12,8 +12,8 @@ export default function HomeLayout({
       <MainHeader /> */}
       <div className="w-full bg-white">
         {children}
-        <TrackShipment />
-        <Footer />
+        <ClosingCTA />
+
       </div>
     </div>
   );
