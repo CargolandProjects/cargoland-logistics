@@ -23,7 +23,6 @@ export default function HomePage() {
       <HowItWorks />
       <AirlineBand />
       <Industries />
-
       <FAQs />
     </div>
   );

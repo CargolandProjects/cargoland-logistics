@@ -1,4 +1,4 @@
-import Footer from "@/components/layout/Footer";
+import { WebsiteFooter } from "@/components/layout/WebsiteFooter";
 import { WebsiteHeader } from "@/components/layout/WebsiteHeader";
 import { ClosingCTA } from "@/components/new-website/home/ClosingCTA";
 
@@ -13,7 +13,7 @@ export default function HomeLayout({
       <div className="w-full bg-white">
         {children}
         <ClosingCTA />
-
+        <WebsiteFooter />
       </div>
     </div>
   );
