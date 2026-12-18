@@ -365,7 +365,7 @@ body {
   }
 
   .btn-navy {
-    @apply bg-secondary text-white;
+    @apply bg-navy text-white;
   }
 
   .btn-navy:hover {

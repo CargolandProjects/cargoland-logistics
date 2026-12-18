@@ -6,6 +6,7 @@ import companyImg from "./company-img.webp";
 import pricingHero from "./pricing-hero.webp";
 import whyUs from "./why-us.webp";
 import verifiedUser from "./verified-user.png"
+import teamPic from "./team-sahco.jpg"
 
 export {
   boxChecked,
@@ -15,5 +16,6 @@ export {
   companyImg,
   pricingHero,
   whyUs,
-  verifiedUser
+  verifiedUser,
+  teamPic
 };

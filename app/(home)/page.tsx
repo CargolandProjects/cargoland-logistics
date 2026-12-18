@@ -8,6 +8,7 @@ import WhyChooseUs from "@/components/deprecated-website-pages/home/WhyChooseUs"
 import { Facts } from "@/components/new-website/home/Facts";
 import { Hero } from "@/components/new-website/home/Hero";
 import { Services } from "@/components/new-website/home/Services";
+import { WhyUs } from "@/components/new-website/home/WhyUs";
 // import { useSession } from "@/lib/hooks/useSession";
 
 export default function HomePage() {
@@ -19,7 +20,7 @@ export default function HomePage() {
       <Hero />
       <Facts />
       <Services />
-      <ChooseFreight />
+      <WhyUs />
       <WhyChooseUs />
       <LivePrices />
       <HowItWorks />
