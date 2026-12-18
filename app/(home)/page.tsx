@@ -1,7 +1,7 @@
 "use client";
 
 import Faqs from "@/components/deprecated-website-pages/home/Faqs";
-import LivePrices from "@/components/deprecated-website-pages/home/LivePrices";
+import { AirlineBand } from "@/components/new-website/home/AirLineBand";
 import { Facts } from "@/components/new-website/home/Facts";
 import { Hero } from "@/components/new-website/home/Hero";
 import { HowItWorks } from "@/components/new-website/home/HowItWorks";
@@ -20,7 +20,7 @@ export default function HomePage() {
       <Services />
       <WhyUs />
       <HowItWorks />
-      <LivePrices />
+      <AirlineBand />
       <Faqs />
     </div>
   );
