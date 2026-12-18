@@ -19,7 +19,7 @@ import { cargolandLogo } from "@/assets/images";
 
 const NAV = [
   { href: "/", label: "Home" },
-  { href: "/#", label: "Services" },
+  { href: "/services", label: "Services" },
   { href: "/#", label: "For Airlines" },
   { href: "/#", label: "Licences" },
   { href: "/#", label: "About" },
@@ -133,10 +133,7 @@ export function WebsiteHeader() {
           >
             Log in
           </Link>
-          <Link
-            href="/book-shipment"
-            className="btn btn-brand max-md:hidden!"
-          >
+          <Link href="/book-shipment" className="btn btn-brand max-md:hidden!">
             Book a shipment <ArrowRight />
           </Link>
 

@@ -499,6 +499,14 @@ body {
   .faq-item[data-state="open"] {
     @apply border-transparent shadow-card;
   }
+
+  .grad {
+    font: inherit;
+    background: linear-gradient(100deg, #fff 0%, #FFC2C4 35%, var(--primary-red-bright) 75%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
 }
 
 @keyframes dot-blink {
