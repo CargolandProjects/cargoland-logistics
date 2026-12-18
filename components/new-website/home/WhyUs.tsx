@@ -64,7 +64,7 @@ export function WhyUs() {
               <div key={title}>
                 <Icon className="mb-3 size-6 text-primary-red" />
                 <h4 className="mb-1.5 text-[17px] font-bold">{title}</h4>
-                <p className="text-[15px] text-brand-gray">{body}</p>
+                <p className="text-[15px] text-gray-600">{body}</p>
               </div>
             ))}
           </div>

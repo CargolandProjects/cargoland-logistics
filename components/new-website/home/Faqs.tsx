@@ -38,7 +38,7 @@ export function FAQs() {
         <Reveal>
           <span className="eyebrow mb-4">Questions</span>
           <h2 className="display-h2">Frequently asked questions</h2>
-          <p className="mt-4 text-base text-brand-gray">
+          <p className="mt-4 text-base text-gray-600">
             Can&apos;t find your answer?{" "}
             <Link href="/contact" className="font-semibold text-primary-red">
               Contact us
@@ -107,7 +107,7 @@ function FAQItem({
             transition={{ duration: 0.25, ease: EASE }}
             className="overflow-hidden"
           >
-            <p className="mt-3 text-base text-brand-gray">{a}</p>
+            <p className="mt-3 text-base text-gray-600">{a}</p>
           </motion.div>
         )}
       </AnimatePresence>

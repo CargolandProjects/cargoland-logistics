@@ -135,7 +135,7 @@ export function WebsiteHeader() {
           </Link>
           <Link
             href="/book-shipment"
-            className="btn btn-brand hidden lg:inline-flex"
+            className="btn btn-brand max-md:hidden!"
           >
             Book a shipment <ArrowRight />
           </Link>

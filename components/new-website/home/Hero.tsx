@@ -41,11 +41,11 @@ export function Hero() {
           <div className="my-9 flex flex-wrap gap-3.5">
             <Link
               href="/book-shipment"
-              className="btn btn-brand btn-glow btn-lg"
+              className="btn btn-brand btn-glow btn-lg max-sm:w-full"
             >
               Book a shipment <ArrowRight />
             </Link>
-            <Link href="/estimate" className="btn btn-glass btn-lg">
+            <Link href="/estimate" className="btn btn-glass btn-lg max-sm:w-full">
               Get a live quote
             </Link>
           </div>

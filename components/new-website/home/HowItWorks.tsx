@@ -42,7 +42,7 @@ export function HowItWorks() {
                 {s.n}
               </span>
               <h4 className="text-[17px] font-bold">{s.h}</h4>
-              <p className="mt-2 text-[15px] text-brand-gray">{s.p}</p>
+              <p className="mt-2 text-[15px] text-gray-600">{s.p}</p>
             </div>
           ))}
         </Reveal>
@@ -58,7 +58,7 @@ export function HowItWorks() {
                 className="aspect-[16/10] w-full rounded-[24px] object-cover shadow-card"
                 sizes="(max-width: 920px) 100vw, 50vw"
               />
-              <figcaption className="mt-3.5 text-[15px] text-brand-gray">
+              <figcaption className="mt-3.5 text-[15px] text-gray-600">
                 <b className="text-brand-black">
                   Book at our counter or online.
                 </b>
@@ -77,7 +77,7 @@ export function HowItWorks() {
                 className="aspect-[16/10] w-full rounded-[24px] object-cover shadow-card"
                 sizes="(max-width: 920px) 100vw, 50vw"
               />
-              <figcaption className="mt-3.5 text-[15px] text-brand-gray">
+              <figcaption className="mt-3.5 text-[15px] text-gray-600">
                 <b className="text-brand-black">Track every step.</b> One
                 tracking number from booking to delivery.
               </figcaption>

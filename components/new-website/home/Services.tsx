@@ -52,7 +52,7 @@ export function Services() {
             <br />
             One accountable partner.
           </h2>
-          <p className="text-lg text-brand-gray">
+          <p className="text-lg text-gray-600">
             From a single parcel to a full aircraft, we handle the booking, the
             paperwork and the customs, and keep you updated at every step.
           </p>
@@ -156,7 +156,7 @@ export function Services() {
                 <h3 className="mb-2 text-xl font-bold tracking-[-.01em]">
                   {t.title}
                 </h3>
-                <p className="text-[15.5px] text-brand-gray">{t.body}</p>
+                <p className="text-[15.5px] text-gray-600">{t.body}</p>
                 <Link
                   href={t.href}
                   className="mt-auto inline-flex items-center gap-2 pt-5 text-[15px] font-semibold text-primary-red"

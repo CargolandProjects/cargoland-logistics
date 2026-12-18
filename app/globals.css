@@ -313,6 +313,7 @@ body {
   
   .website-scope .container { @apply max-w-[1240px]; }
   .website-scope .padding-x { @apply px-5 sm:px-7; }
+  .website-scope .display-h1, .website-scope .display-h2 { @apply font-inter }
 
   /* ============ MIGRATION: LANDING PAGE PRIMITIVES ============ */
 
@@ -408,7 +409,7 @@ body {
 
   /* --- Eyebrow --- */
   .eyebrow {
-    @apply inline-flex items-center gap-2.5 text-[12.5px] font-bold uppercase tracking-[.14em] text-primary-red;
+    @apply inline-flex items-center gap-2.5 text-[12.5px] font-bold uppercase tracking-[.14em] text-primary-red mb-4;
   }
 
   .eyebrow::before {
