@@ -48,17 +48,17 @@ export function WebsiteHeader() {
         }`}
       >
         <div className="container padding-x flex h-9 items-center justify-between">
-          <div className="flex items-center gap-6 ">
+          <div className="flex items-center gap-6">
             <a
               href="tel:+2348127631001"
-              className="inline-flex items-center gap-1.5 hover:text-white text-[13px]"
+              className="inline-flex items-center gap-1.5 text-[13px] hover:text-white"
             >
               <Phone className="size-3" />
               +234 812 763 1001
             </a>
             <a
               href="mailto:info@cargoland.africa"
-              className="inline-flex items-center gap-1.5 hover:text-white text-[13px]"
+              className="inline-flex items-center gap-1.5 text-[13px] hover:text-white"
             >
               <Mail className="size-3" />
               info@cargoland.africa
@@ -94,53 +94,21 @@ export function WebsiteHeader() {
           />
         </Link>
 
-        {/* Same <nav> — horizontal at lg+, full-width dropdown when open.
-            top-full resolves to the sticky <header>, matching original .nav.open. */}
-        <nav
-          className={
-            menuOpen
-              ? "absolute inset-x-0 top-full z-50 flex flex-col gap-0.5 border-b border-white/10 bg-dark-navy px-5 pb-6 pt-4 lg:hidden"
-              : "ml-2 hidden items-center gap-0.5 lg:flex"
-          }
-        >
+        {/* Desktop nav — breakpoint only, always visible at lg+ regardless of menuOpen */}
+        <nav className="ml-2 hidden items-center gap-0.5 lg:flex">
           {NAV.map((n) => (
             <Link
               key={n.href}
               href={n.href}
-              onClick={() => setMenuOpen(false)}
-              className={
-                menuOpen
-                  ? "rounded-[10px] px-3 py-3.5 text-[17px] font-medium text-white/70 hover:text-white"
-                  : `relative rounded-[10px] px-3.5 py-2 text-[15px] font-medium transition-colors ${
-                      isActive(n.href)
-                        ? "text-white after:absolute after:inset-x-3.5 after:bottom-0.5 after:h-0.5 after:rounded-full after:bg-primary-red"
-                        : "text-white/70 hover:text-white"
-                    }`
-              }
+              className={`relative rounded-[10px] px-3.5 py-2 text-[15px] font-medium transition-colors ${
+                isActive(n.href)
+                  ? "text-white after:absolute after:inset-x-3.5 after:bottom-0.5 after:h-0.5 after:rounded-full after:bg-primary-red"
+                  : "text-white/70 hover:text-white"
+              }`}
             >
               {n.label}
             </Link>
           ))}
-
-          {/* mobile-only — matches .nav-mobile-only from original */}
-          {menuOpen && (
-            <>
-              <Link
-                href="/track-shipment"
-                onClick={() => setMenuOpen(false)}
-                className="rounded-[10px] px-3 py-3.5 text-[17px] font-medium text-white/70 hover:text-white"
-              >
-                Track a shipment
-              </Link>
-              <Link
-                href="/login"
-                onClick={() => setMenuOpen(false)}
-                className="rounded-[10px] px-3 py-3.5 text-[17px] font-medium text-white/70 hover:text-white"
-              >
-                Log in
-              </Link>
-            </>
-          )}
         </nav>
 
         <div className="ml-auto flex items-center gap-4">
@@ -170,9 +138,6 @@ export function WebsiteHeader() {
             onClick={() => setMenuOpen((v) => !v)}
             className="grid size-10 place-items-center rounded-md text-white lg:hidden"
           >
-            {/* gap-[5px] = original's collapsed margin: 2px span + 5px gap = 7px
-                center-to-center, so translateY(7px) lands spans 1 & 3 exactly on
-                span 2's center → clean X */}
             <span className="flex flex-col items-center justify-center gap-[5px]">
               <span
                 className="block h-0.5 w-6 rounded bg-white transition duration-[250ms]"
@@ -198,6 +163,38 @@ export function WebsiteHeader() {
           </button>
         </div>
       </div>
+
+      {/* Mobile dropdown — breakpoint-gated (lg:hidden) AND only mounted when menuOpen.
+          Two independent gates: the state decides whether it exists, the breakpoint
+          decides whether it renders. At lg+ it's always off, so no resize edge case. */}
+      {menuOpen && (
+        <nav className="absolute inset-x-0 top-full z-50 flex flex-col gap-0.5 border-b border-white/10 bg-dark-navy px-5 pb-6 pt-4 lg:hidden">
+          {NAV.map((n) => (
+            <Link
+              key={n.href}
+              href={n.href}
+              onClick={() => setMenuOpen(false)}
+              className="rounded-[10px] px-3 py-3.5 text-[17px] font-medium text-white/70 hover:text-white"
+            >
+              {n.label}
+            </Link>
+          ))}
+          <Link
+            href="/track-shipment"
+            onClick={() => setMenuOpen(false)}
+            className="rounded-[10px] px-3 py-3.5 text-[17px] font-medium text-white/70 hover:text-white"
+          >
+            Track a shipment
+          </Link>
+          <Link
+            href="/login"
+            onClick={() => setMenuOpen(false)}
+            className="rounded-[10px] px-3 py-3.5 text-[17px] font-medium text-white/70 hover:text-white"
+          >
+            Log in
+          </Link>
+        </nav>
+      )}
     </header>
   );
 }
