@@ -18,14 +18,14 @@ export function Hero() {
       <div aria-hidden className="grid-lines absolute inset-0 -z-10" />
       <HeroRoutes />
 
-      <div className="mx-auto grid max-w-[1240px] grid-cols-1 items-center gap-16 px-7 pb-28 pt-24 lg:grid-cols-[1.12fr_.88fr]">
+      <div className="mx-auto grid max-w-[1240px] grid-cols-1 items-center padding-x gap-16 pb-28 pt-8 sm:pt-16 md:pt-24 lg:grid-cols-[1.12fr_.88fr]">
         <div>
           <span className="pill mb-6">
             <span className="pill-dot" />
             NCAA-certified cargo agent · Licensed Nigeria Customs agent
           </span>
 
-          <h1 className="display-h1 mb-6">
+          <h1 className="display-h1  mb-6">
             Your licensed cargo partner at{" "}
             <span className="display-h1 bg-[linear-gradient(100deg,#fff_0%,#FFC2C4_35%,#FF4D3D_75%)] bg-clip-text text-transparent">
               Lagos Airport.

@@ -14,7 +14,7 @@ export function Facts() {
             key={f.label}
             className={`border-border px-6 py-10 ${i % 2 === 1 ? "border-r-0" : ""} lg:border-r lg:last:border-r-0`}
           >
-            <b className="block font-heading text-4xl font-extrabold leading-[1.1] tracking-[-.03em] text-secondary">
+            <b className="block word-tight text-4xl font-extrabold leading-[1.1] tracking-[-.03em] text-secondary">
               {f.b}
             </b>
             <span className="text-[14.5px] text-brand-gray">{f.label}</span>
