@@ -20,7 +20,7 @@ import { cargolandLogo } from "@/assets/images";
 const NAV = [
   { href: "/", label: "Home" },
   { href: "/services", label: "Services" },
-  { href: "/#", label: "For Airlines" },
+  { href: "/airlines", label: "For Airlines" },
   { href: "/#", label: "Licences" },
   { href: "/#", label: "About" },
   { href: "/#", label: "Contact" },
