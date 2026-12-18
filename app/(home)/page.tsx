@@ -1,8 +1,8 @@
 "use client";
 
-import Faqs from "@/components/deprecated-website-pages/home/Faqs";
 import { AirlineBand } from "@/components/new-website/home/AirLineBand";
 import { Facts } from "@/components/new-website/home/Facts";
+import { FAQs } from "@/components/new-website/home/Faqs";
 import { Hero } from "@/components/new-website/home/Hero";
 import { HowItWorks } from "@/components/new-website/home/HowItWorks";
 import { Industries } from "@/components/new-website/home/Industries";
@@ -23,7 +23,8 @@ export default function HomePage() {
       <HowItWorks />
       <AirlineBand />
       <Industries />
-      <Faqs />
+
+      <FAQs />
     </div>
   );
 }
