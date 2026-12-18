@@ -1,21 +1,20 @@
-import TrackShipment from "@/components/websitePages/home/TrackShipment";
-import Footer from "@/components/layout/Footer";
-import ContactHeader from "@/components/layout/ContactHeader";
-import MainHeader from "@/components/layout/Header";
+import { WebsiteFooter } from "@/components/layout/WebsiteFooter";
+import { WebsiteHeader } from "@/components/layout/WebsiteHeader";
+import { ClosingCTA } from "@/components/new-website/home/ClosingCTA";
 
 export default function HomeLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <>
-      <ContactHeader />
-      <MainHeader />
-      
-      <div className="w-full max-w-[1554px] mx-auto bg-white">
+    <div className="website-scope">
+      <WebsiteHeader />
+      {/* <ContactHeader />
+      <MainHeader /> */}
+      <div className="w-full bg-white">
         {children}
-        <TrackShipment />
-        <Footer />
-      </div>{" "}
-    </>
+        <ClosingCTA />
+        <WebsiteFooter />
+      </div>
+    </div>
   );
 }

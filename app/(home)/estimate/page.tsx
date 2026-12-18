@@ -1,4 +1,4 @@
-import EstimatePageContent from "@/components/websitePages/EstimatePageContent";
+import EstimatePageContent from "@/components/deprecated-website-pages/EstimatePageContent";
 
 export const metadata = {
   title: "Shipping Estimate",

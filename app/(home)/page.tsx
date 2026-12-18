@@ -1,28 +1,29 @@
 "use client";
 
-import ChooseFreight from "@/components/websitePages/home/ChooseFreight";
-import Faqs from "@/components/websitePages/home/Faqs";
-import Hero from "@/components/websitePages/home/Hero";
-import HowItWorks from "@/components/websitePages/home/HowItWorks";
-import LivePrices from "@/components/websitePages/home/LivePrices";
-import Stats from "@/components/websitePages/home/Stats";
-import WhyChooseUs from "@/components/websitePages/home/WhyChooseUs";
-import { useSession } from "@/lib/hooks/useSession";
+import { AirlineBand } from "@/components/new-website/home/AirLineBand";
+import { Facts } from "@/components/new-website/home/Facts";
+import { FAQs } from "@/components/new-website/home/Faqs";
+import { Hero } from "@/components/new-website/home/Hero";
+import { HowItWorks } from "@/components/new-website/home/HowItWorks";
+import { Industries } from "@/components/new-website/home/Industries";
+import { Services } from "@/components/new-website/home/Services";
+import { WhyUs } from "@/components/new-website/home/WhyUs";
+// import { useSession } from "@/lib/hooks/useSession";
 
 export default function HomePage() {
-  const { session, status, isTeamMember } = useSession();
-  
-  console.log("Session:", session, status, isTeamMember);
+  // const { session, status, isTeamMember } = useSession();
+
+  // console.log("Session:", session, status, isTeamMember);
   return (
     <div>
       <Hero />
-      <Stats />
-      <ChooseFreight />
-      <WhyChooseUs />
-      {/* <ShippingPrices /> */}
-      <LivePrices />
+      <Facts />
+      <Services />
+      <WhyUs />
       <HowItWorks />
-      <Faqs />
+      <AirlineBand />
+      <Industries />
+      <FAQs />
     </div>
   );
 }

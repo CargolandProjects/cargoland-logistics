@@ -1,6 +1,6 @@
-import PopularRoutes from "@/components/websitePages/pricing/PopularRoutes";
-import PricingHero from "@/components/websitePages/pricing/PricingHero";
-import PricingLivePrices from "@/components/websitePages/pricing/PricingLivePrices";
+import PopularRoutes from "@/components/deprecated-website-pages/pricing/PopularRoutes";
+import PricingHero from "@/components/deprecated-website-pages/pricing/PricingHero";
+import PricingLivePrices from "@/components/deprecated-website-pages/pricing/PricingLivePrices";
 
 export const metadata = {
   title: "Freight Rates & Pricing",

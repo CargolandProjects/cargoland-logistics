@@ -49,7 +49,7 @@ const ShipmentForm = () => {
   const { isAuthenticated } = useSession();
   const router = useRouter();
 
-  const [step, setStep] = useState(3);
+  const [step, setStep] = useState(1);
   const [open, setOpen] = useState(false);
   const [hasSubmitted, setHasSubmitted] = useState(false);
   const [showConfirm, setShowConfirm] = useState(false);
