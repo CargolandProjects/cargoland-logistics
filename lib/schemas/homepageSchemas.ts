@@ -34,8 +34,17 @@ export const quoteSchema = z.object({
 
 export type QuoteForm = z.infer<typeof quoteSchema>;
 
+export const TOPICS = [
+  "A quote or booking",
+  "Customs clearing",
+  "Warehousing",
+  "Airline partnership",
+  "A delayed or lost shipment",
+  "Something else",
+] as const;
+
 export const contactSchema = z.object({
-  topic: z.string().min(1, "Pick a topic"),
+  topic: z.enum(TOPICS, {error: "Pick a topic"}),
   name: z.string().trim().min(2, "Please enter your name"),
   company: z.string().trim().optional(),
   email: z.string().trim().email("Enter a valid email"),
