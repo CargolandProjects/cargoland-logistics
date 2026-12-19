@@ -23,6 +23,7 @@ const NAV = [
   { href: "/airlines", label: "For Airlines" },
   { href: "/licenses", label: "Licences" },
   { href: "/about", label: "About" },
+  { href: "/contact", label: "Contact" },
 ] as const;
 
 export function WebsiteHeader() {
