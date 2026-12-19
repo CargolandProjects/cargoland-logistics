@@ -59,7 +59,7 @@ export default function AirlinesPage() {
             For airlines and partners
           </span>
 
-          <h1 className="mb-5 lg:max-w-[900px] font-heading text-[clamp(38px,4.6vw,62px)] font-extrabold leading-[1.02] tracking-[-.028em]">
+          <h1 className="mb-5 lg:max-w-[900px] text-[clamp(38px,4.6vw,62px)] font-extrabold leading-[1.02] tracking-[-.028em]">
             Your cargo sales partner <span className="grad">in Nigeria.</span>
           </h1>
 
