@@ -1,4 +1,4 @@
-import ContactPageContent from "@/components/deprecated-website-pages/ContactPageContent";
+import ContactPageContent from "@/components/new-website/contact/ContactPageContent";
 
 export const metadata = {
   title: "Contact Us",
