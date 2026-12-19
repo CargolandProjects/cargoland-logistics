@@ -1,4 +1,3 @@
-import PopularRoutes from "@/components/deprecated-website-pages/pricing/PopularRoutes";
 import PricingHero from "@/components/deprecated-website-pages/pricing/PricingHero";
 import PricingLivePrices from "@/components/deprecated-website-pages/pricing/PricingLivePrices";
 

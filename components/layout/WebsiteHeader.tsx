@@ -96,7 +96,7 @@ export function WebsiteHeader() {
           <Image
             src={cargolandLogo}
             alt="Cargoland Logistics"
-            className="w-[98px]"
+            className="w-[81px] md:w-[98px]"
             width={190}
             height={38}
             priority

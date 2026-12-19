@@ -18,7 +18,7 @@ export function Hero() {
       <div aria-hidden className="grid-lines absolute inset-0 -z-10" />
       <HeroRoutes />
 
-      <div className="mx-auto grid max-w-[1240px] grid-cols-1 items-center padding-x gap-16 pb-28 pt-8 sm:pt-16 md:pt-24 lg:grid-cols-[1.12fr_.88fr]">
+      <div className="mx-auto grid max-w-[1240px] grid-cols-1 items-center padding-x gap-12 md:pb-18.25 pt-8 sm:pt-16 md:pt-24 lg:grid-cols-[1.12fr_.88fr]">
         <div>
           <span className="pill mb-6">
             <span className="pill-dot" />

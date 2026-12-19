@@ -58,7 +58,7 @@ export function Services() {
           </p>
         </Reveal>
 
-        <div className="grid grid-cols-1 gap-5 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-4">
           {/* Big dark tile — span 2×2 */}
           <Reveal className="lg:col-span-2 lg:row-span-2">
             <article className="relative flex h-full flex-col overflow-hidden rounded-card bg-gradient-to-br from-navy to-dark-navy p-10 text-white">
@@ -90,7 +90,7 @@ export function Services() {
               {/* Decorative flying plane — Material `flight` icon, pre-rotated to point +X
     so rotate="auto" aligns the nose with the path tangent */}
               <svg
-                className="pointer-events-none absolute bottom-24 left-7 right-7 h-48 opacity-90"
+                className="max-md:hidden pointer-events-none absolute bottom-24 left-7 right-7 h-48 opacity-90"
                 viewBox="0 0 500 200"
                 preserveAspectRatio="xMidYMid meet"
                 aria-hidden
