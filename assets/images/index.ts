@@ -14,6 +14,7 @@ import airLoading from "./air-loading.jpg";
 import vanRiders from "./van-riders.jpg";
 import warehouse from "./warehouse.jpg";
 import charterLoading from "./charter-loading.jpg";
+import frontDesk from "./front-desk.jpg";
 
 export {
   boxChecked,
@@ -32,4 +33,5 @@ export {
   vanRiders,
   warehouse,
   charterLoading,
+  frontDesk
 };
